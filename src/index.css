@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.cneter-header {
+  @apply flex items-center justify-between;
+}
+
+.btn-theme {
+  @apply rounded-md  transition-all  duration-500 active:bg-gray-100 max-w-20 w-full;
+}
